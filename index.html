@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SushiFeel | Premium Sushi & Delivery</title>
+    <meta name="description" content="Experimenta el sabor único de SushiFeel. Pedidos directos por WhatsApp.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Sushi<span>Feel</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="nav-extra">
+                <a href="#menu" class="cta-mini">Pedir Ahora</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content container">
+                <h1 class="hero-title">Arte en cada <span>Bocado</span></h1>
+                <p class="hero-subtitle">Descubre la esencia del sushi premium, preparado con pasión y frescura inigualable.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">Ver el Menú</a>
+                    <a href="#about" class="btn btn-outline">Nuestra Historia</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container about-grid">
+                <div class="about-img">
+                    <div class="img-wrapper">
+                         <!-- Placeholder for generated image -->
+                        <img src="about-sushi.jpg" alt="Preparación de Sushi" id="about-sushi-img">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">Nuestra <span>Esencia</span></h2>
+                    <p>En SushiFeel, no solo preparamos comida; creamos experiencias. Cada rollo es una obra de arte, elaborada con los ingredientes más frescos del mercado y una técnica que fusiona la tradición con la innovación.</p>
+                    <p>Nacido en Tucumán, nos enfocamos en llevar la alta cocina japonesa directamente a tu mesa, con la comodidad de un clic.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestro <span>Menú</span></h2>
+                    <p>Selecciona tus favoritos y pídelos directamente por WhatsApp.</p>
+                </div>
+                
+                <div class="menu-categories">
+                    <button class="filter-btn active" data-filter="all">Todo</button>
+                    <button class="filter-btn" data-filter="rolls">Rolls</button>
+                    <button class="filter-btn" data-filter="combos">Combos</button>
+                    <button class="filter-btn" data-filter="entradas">Entradas</button>
+                </div>
+
+                <div id="product-grid" class="product-grid">
+                    <!-- Products will be injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container contact-content">
+                <h2 class="section-title">¿Listo para <span>Sentir</span>?</h2>
+                <p>Estamos en San Miguel de Tucumán. Pedidos y consultas abiertas.</p>
+                <div class="contact-info">
+                    <p><strong>WhatsApp:</strong> +54 381 649 0060</p>
+                    <p><strong>Horarios:</strong> Mar - Dom / 19:30 a 00:00</p>
+                </div>
+                <a href="https://wa.me/543816490060" target="_blank" class="btn btn-primary">Chatear con un Asesor</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SushiFeel. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
